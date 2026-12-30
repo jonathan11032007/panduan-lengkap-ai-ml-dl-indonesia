@@ -1,0 +1,11 @@
+{
+  "nama_sistem": "Nusantara Sovereign AI Engine v1.0",
+  "ketergantungan_api_eksternal": "TIDAK ADA (100% Mandiri / Self-Hosted)",
+  "format_kompresi": "Group-Wise INT8 Quantization (group_size=32)",
+  "ukuran_fp32_kb": 324.0,
+  "ukuran_int8_kb": 86.06,
+  "ukuran_int4_kb": 45.56,
+  "akurasi_int8_persen": 93.0,
+  "jumlah_dokumen_rag_lokal": 5,
+  "rata_rata_latensi_agen_ms": 0.372
+}
